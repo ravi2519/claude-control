@@ -1,0 +1,27 @@
+# Swift Package Manager
+.build/
+*.o
+*.d
+*.resolved
+
+# Xcode
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+*.moved-to-trash/
+
+# macOS
+.DS_Store
+**/.DS_Store
+*.swp
+*.swo
+
+# Claude Code local settings (user-specific)
+.claude/settings.local.json
+
+# Generated artifacts
+*.app
+*.icns
+*.iconset
